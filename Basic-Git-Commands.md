@@ -14,3 +14,6 @@ git commit -a -m "did this and that"
 git commit -a -m "did some more stuff"
 
 git push origin aarons-branch
+
+... got to github.com and create a pull request for your branch to smaster
+
